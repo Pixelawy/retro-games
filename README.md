@@ -10,7 +10,7 @@ Classic games remade with a twist. Free to play in the browser.
 
 | # | اللعبة | العب | الكود |
 |---|---|---|---|
-| 1 | **تعبان النيون** Neon Snake | [العب دلوقتي](https://pixelawy.github.io/retro-games/01-neon-snake/) | [01-neon-snake](01-neon-snake) |
+| 1 | **تعبان النيون** Neon Snake | [العب دلوقتي](https://pixelawy.github.io/retro-games/01-neon-snake/) · [itch.io](https://pixelawy.itch.io/neon-snake) | [01-neon-snake](01-neon-snake) |
 
 ## لعبة رقم 1: تعبان النيون
 
