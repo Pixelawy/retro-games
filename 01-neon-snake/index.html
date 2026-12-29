@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تعبان النيون</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21C3 14 2 10 2 7.5A5.2 5.2 0 0 1 12 5a5.2 5.2 0 0 1 10 2.5C22 10 21 14 12 21Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .8-5.200 4.800 1.400 7L12 17.700 5.800 21.200l1.400-7L2 9.400l7-.8Z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.500"/><rect x="14" y="5" width="4" height="14" rx="1.500"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Zm2.500 0h5V8a2.500 2.500 0 0 0-5 0Z"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9Z"/><path class="wave" d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5Z"/></symbol>
+  <symbol id="i-slow" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1.200 10.500 3.600 2.600-1.200 1.600-4.400-3.200V6.500h2Z"/></symbol>
+  <symbol id="i-double" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6Z"/></symbol>
+</svg>
+
+<main class="app">
+  <header class="hud">
+    <div class="where"><span id="num">1</span><div><strong id="level"></strong><small id="goal"></small></div></div>
+    <div class="points"><small>السكور</small><strong id="score">0</strong></div>
+    <div class="side">
+      <div id="lives" role="img"></div>
+      <button class="icon" id="sound" aria-label="الصوت"><svg><use href="#i-sound"/></svg></button>
+      <button class="icon" id="pause" aria-label="وقفة"><svg><use href="#i-pause"/></svg></button>
+    </div>
+  </header>
+  <div class="goalbar"><i id="fill"></i></div>
+
+  <div class="stage">
+    <canvas id="game" width="1080" height="1440"></canvas>
+    <div id="banner" hidden></div>
+    <div id="overlay">
+      <section class="panel" id="panel">
+        <div id="stars" hidden></div>
+        <h1 id="title"></h1>
+        <p id="text"></p>
+        <dl id="stats" hidden><div><dt>السكور</dt><dd id="s-score"></dd></div><div><dt>أعلى سكور</dt><dd id="s-best"></dd></div></dl>
+        <button id="play"></button>
+        <div class="more"><button id="again">من أول المرحلة</button><button id="home">كل المراحل</button></div>
+        <div id="map"></div>
+        <p class="keys" id="keys">الأسهم للحركة، والمسافة للوقفة. على الموبايل اسحب بصباعك.</p>
+      </section>
+    </div>
+  </div>
+  <div id="effects"></div>
+</main>
+<script src="game.js"></script>
+<script src="art.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
