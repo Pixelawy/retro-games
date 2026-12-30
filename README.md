@@ -5,7 +5,7 @@
 
 Classic games remade with a twist. Free to play in the browser.
 
-[**العب كل الألعاب**](https://pixelawy.github.io/retro-games/) · [فيسبوك](https://www.facebook.com/playpixelawy) · [إنستجرام](https://www.instagram.com/playpixelawy/) · [تيك توك](https://www.tiktok.com/@awypichjwib) · [X](https://x.com/playpixelawy) · [ديسكورد](https://discord.gg/2Mv3CFjvHY) · [itch.io](https://pixelawy.itch.io)
+[**العب كل الألعاب**](https://pixelawy.github.io/retro-games/) · [يوتيوب](https://www.youtube.com/@playpixelawy) · [فيسبوك](https://www.facebook.com/playpixelawy) · [إنستجرام](https://www.instagram.com/playpixelawy/) · [تيك توك](https://www.tiktok.com/@awypichjwib) · [X](https://x.com/playpixelawy) · [ديسكورد](https://discord.gg/2Mv3CFjvHY) · [itch.io](https://pixelawy.itch.io)
 </div>
 
 ## الألعاب | Games
