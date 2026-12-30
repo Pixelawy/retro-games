@@ -33,4 +33,10 @@ Classic games remade with a twist. Free to play in the browser.
 
 **In English:** the classic snake game where every bite moves the walls. 10 levels, 5 worlds, moving enemies, gates and power-ups. Arrow keys or WASD to move, Space to pause, swipe on phones. No build step: open `01-neon-snake/index.html`.
 
+## الرخصة | License
+
+**مسموح:** تحمّل الكود، وتتعلم منه، وتعدّل فيه، وتنشر نسختك ببلاش، بشرط تسيب اسم بكسلاوي ورابط الرخصة.
+**ممنوع:** البيع أو أي استخدام تجاري للكود أو الرسومات أو نسخة معدّلة منهم.
+
+You may download, study, change and share the games for free, as long as you keep the Pixelawy notice and the license. Selling them or any other commercial use is not allowed. The full terms are in [LICENSE.md](LICENSE.md) (PolyForm Noncommercial 1.0.0).
 The Cairo font is used under the SIL Open Font License (see `01-neon-snake/fonts/LICENSE.txt`).
