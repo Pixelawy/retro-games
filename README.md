@@ -4,6 +4,8 @@
 **لعبة من زمان.. كل يوم بشكل جديد**
 
 Classic games remade with a twist. Free to play in the browser.
+
+[**العب كل الألعاب**](https://pixelawy.github.io/retro-games/) · [فيسبوك](https://www.facebook.com/playpixelawy) · [إنستجرام](https://www.instagram.com/playpixelawy/) · [تيك توك](https://www.tiktok.com/@awypichjwib) · [itch.io](https://pixelawy.itch.io)
 </div>
 
 ## الألعاب | Games

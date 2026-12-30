@@ -25,6 +25,10 @@ a.game img { display: block; width: 100%; aspect-ratio: 630 / 500; object-fit: c
 a.game div { padding: 12px 16px 16px; }
 a.game small { color: #ffc62e; font-weight: 700; }
 a.game b { display: block; font-size: 21px; }
+.social { display: flex; justify-content: center; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+.social a { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 14px; background: #1a1238; border: 2px solid #34246a; color: #fff; transition: transform .15s, border-color .15s; }
+.social a:hover, .social a:focus-visible { transform: translateY(-3px); border-color: #ffc62e; color: #ffc62e; outline: none; }
+.social svg { width: 24px; height: 24px; fill: currentColor; }
 footer { text-align: center; margin-top: 40px; }
 footer a { color: #8affc0; }
 @media (prefers-reduced-motion: reduce) { a.game { transition: none; } }
@@ -36,6 +40,13 @@ footer a { color: #8affc0; }
 <img src="brand/profile.png" alt="">
 <h1>بكسلاوي</h1>
 <p>لعبة من زمان كل يوم، تلعبها ببلاش من المتصفح</p>
+<nav class="social" aria-label="حسابات بكسلاوي">
+<a href="https://www.facebook.com/playpixelawy" title="فيسبوك" aria-label="فيسبوك"><svg viewBox="0 0 24 24"><path d="M14 22v-8h2.8l.5-3.4H14V8.500c0-1 .4-1.700 1.800-1.700h1.700V3.700C17.100 3.600 16.200 3.500 15.200 3.500c-2.700 0-4.500 1.600-4.500 4.600v2.500H7.700V14h3v8z"/></svg></a>
+<a href="https://www.instagram.com/playpixelawy/" title="إنستجرام" aria-label="إنستجرام"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.500 2h9A5.500 5.500 0 0 1 22 7.500v9a5.500 5.500 0 0 1-5.500 5.500h-9A5.500 5.500 0 0 1 2 16.500v-9A5.500 5.500 0 0 1 7.500 2zm0 2A3.500 3.500 0 0 0 4 7.500v9A3.500 3.500 0 0 0 7.500 20h9a3.500 3.500 0 0 0 3.500-3.500v-9A3.500 3.500 0 0 0 16.500 4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.300-3.500a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400z"/></svg></a>
+<a href="https://www.tiktok.com/@awypichjwib" title="تيك توك" aria-label="تيك توك"><svg viewBox="0 0 24 24"><path d="M12.500 2h3.300c.3 2.500 1.800 4.200 4.200 4.400v3.300c-1.500 0-2.900-.5-4.100-1.300v6.700A6.900 6.900 0 1 1 9 8.300c.4 0 .7 0 1 .1v3.500a3.500 3.500 0 1 0 2.500 3.300z"/></svg></a>
+<a href="https://pixelawy.itch.io" title="itch.io" aria-label="itch.io"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.500 6h9A5.500 5.500 0 0 1 22 11.500v3.300a3.200 3.200 0 0 1-5.800 1.900L15.600 16H8.400l-.6.700A3.200 3.200 0 0 1 2 14.800v-3.300A5.500 5.500 0 0 1 7.500 6zM7 8.500V10H5.500v2H7v1.500h2V12h1.500v-2H9V8.500zm8.700 1.300a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400zm2.600 2a1.200 1.200 0 1 0 0 2.400 1.200 1.200 0 0 0 0-2.400z"/></svg></a>
+<a href="https://github.com/Pixelawy" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.100.7-.2.700-.5v-1.700c-2.800.6-3.400-1.300-3.400-1.300-.4-1.200-1.100-1.500-1.100-1.500-.9-.6.100-.6.100-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.100-.6.300-1.100.6-1.300-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.700 1a9.500 9.500 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.700.6.7 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.300.7.900.7 1.900V21c0 .3.200.6.700.5A10 10 0 0 0 12 2z"/></svg></a>
+</nav>
 </header>
 <div id="games"></div>
 <footer><a href="https://github.com/Pixelawy/retro-games">الكود كامل على GitHub</a></footer>
